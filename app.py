@@ -23,7 +23,7 @@ conf_level = st.sidebar.slider(
 def load_model():
     # Формат суворого ID: "назва-проєкту/номер-версії"
     model_id = "ss-wheat-harvesting/7" 
-    my_api_key = "eYvSJbe1b6RvwwtAQx5u"
+    my_api_key = st.secrets["ROBOFLOW_API_KEY"]
     # Бібліотека автоматично підтягне API ключ із налаштувань
    
     
