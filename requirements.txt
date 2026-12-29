@@ -1,6 +1,4 @@
 streamlit
 inference
-opencv-python-headless
-pillow
-numpy
 supervision
+opencv-python-headless
